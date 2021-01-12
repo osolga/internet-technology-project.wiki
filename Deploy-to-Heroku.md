@@ -17,3 +17,9 @@ Every member can test to deploy the app.
 ### 4. Deploy "**main**" branch
 but we got an error with push failed as the figure below
 ![](https://github.com/osolga/internet-technology-project/blob/main/images/deployMainBranch.jpg)
+
+***
+### 5. Deploy unsuccessful (in detail)
+We have tried to fix the work on IntelliJ many times but still got the same errors
+![](https://github.com/osolga/internet-technology-project/blob/main/images/deployMainBranchFailed.jpg)
+
