@@ -25,6 +25,6 @@ Here we introduce the list of views implemented on the home page of the Bear Bel
 | Contact Us |
 | ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/contact.png)|
 | Contact Us Logged in |
-| ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/dynamic_logged_in_contact.png|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/dynamic_logged_in_contact.png)|
 | Contact Us Responsive|
 | ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/contact2.png)|
