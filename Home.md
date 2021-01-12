@@ -23,7 +23,7 @@ Bar Employee side (admin):
 
 ### User Stories vs Views
 
-The list of required user stories:
+**The list of required user stories:**
 
 1. As a [user], I want to have a Web app so that I can use it on my different
 mobile devices and desktop.
@@ -41,9 +41,7 @@ Web app.
 8. As a [user], I want to log-in so that I can authenticate myself.
 9. As a [user], I want to edit my profile so that my data is stored securely.
 
-There is the list of views implemented at the Bear Belly Bar website. Each view is connected to the user story.
-
-List of views
+**List of views implemented in Bear Belly Bar**
 
 General:
 * Front Page:
@@ -69,6 +67,7 @@ Bar Employee side (admin):
 * All Customers 
 * All Reservations
 
+**This table shows that each view is connected to the user story.**
 
 | User Story <br/> Number | Bear Belly Bar View|
 | -------------     | ------------- |       
