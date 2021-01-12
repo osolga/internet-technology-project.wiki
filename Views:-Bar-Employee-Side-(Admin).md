@@ -17,3 +17,7 @@
 | ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminDashboard.png)|
 | Admin Dashboard Responsive|
 | ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminDashboard2.png)|
+| Admin Reservation lists |
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRes.png)|
+| Admin Reservation lists Responsive|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRes2.png)|
