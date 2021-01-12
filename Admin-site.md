@@ -1,1 +1,0 @@
-This shows the admin pages
