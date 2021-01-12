@@ -1,6 +1,5 @@
-### List of views
 
-| Full  | 
+| List of views  | 
 | ------------- | 
 | Admin Login   |
 | ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminLogin.png) | 
