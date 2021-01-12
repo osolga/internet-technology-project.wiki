@@ -13,3 +13,7 @@
 | ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminEdit.png)|
 | Admin Edit Profile Responsive|
 | ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminEdit2.png)|
+| Admin Dashboard |
+| https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminDashboard.png|
+| Admin Dashboard Responsive|
+| https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminDashboard2.png|
