@@ -10,6 +10,6 @@
 | Admin Register Responsive|
 | ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRegister2.png)|
 | Admin Edit Profile |
-| https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminEdit.png|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminEdit.png)|
 | Admin Edit Profile Responsive|
-| https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminEdit2.png|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminEdit2.png)|
