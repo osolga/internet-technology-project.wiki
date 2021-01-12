@@ -1,4 +1,4 @@
-Here we introduce the list of views implemented on the home page of the Bear Belly Bar website.
+Here we introduce the list of views implemented from the Admin's side of the Bear Belly Bar website.
 
 | List of views  | 
 | ------------- | 
