@@ -26,7 +26,7 @@ Bar Employee side (admin):
 
 ### User Stories vs Views
 
-**The list of required user stories:**
+**List of required user stories:**
 
 1. As a [user], I want to have a Web app so that I can use it on my different
 mobile devices and desktop.
