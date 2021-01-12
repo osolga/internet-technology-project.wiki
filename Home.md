@@ -16,10 +16,9 @@ Bar Customer side:
 * Possibility to make a reservation at the bar
 
 Bar Employee side (admin):
-* Possibility to have a profile as admin 
-Possibility 
+* Possibility to have a profile as the website admin 
+* Possibility to see the list of customers & reservations
 
-
-### Decide decision
+### Design decision
 
 
