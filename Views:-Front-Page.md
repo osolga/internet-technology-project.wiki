@@ -3,18 +3,18 @@ DRAFT
 | List of views  | 
 | ------------- | 
 | Landing   |
-| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminLogin.png) | 
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/landing.png) | 
 |  Landing Responsive  |
-|![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminLogin2.png)|
+|![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/landing2.png)|
 | Menu |
-| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRegister.png)|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/menu.png)|
 | Menu Responsive|
-| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRegister2.png)|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/menu2.png)|
 | About Us |
-| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminEdit.png)|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/aboutUs.png)|
 | About Us Responsive|
-| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminEdit2.png)|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/aboutUs2.png)|
 | Contact Us |
-| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminDashboard.png)|
+| ![](https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/contact.png)|
 | Contact Responsive|
-| ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminDashboard2.png)|
+| https://github.com/osolga/internet-technology-project/blob/main/images/homeViews/contact2.png|
