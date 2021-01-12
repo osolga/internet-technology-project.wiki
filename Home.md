@@ -1,6 +1,6 @@
 Welcome to the internet-technology-project Bear Belly Bar!
 
-The website is aiming to support the work of a fictional local bar in Basel.
+This website is aiming to support the work of a fictional local bar in Basel.
 
 ### Requirement analysis
 
@@ -16,8 +16,8 @@ Bar Customer side:
 * Possibility to make a reservation at the bar
 
 Bar Employee side (admin):
-* Possibility to view personal information in your private account and edit it
-* Possibility to have a profile as admin (bar employee)
+* Possibility to have a profile as admin 
+Possibility 
 
 
 ### Decide decision
