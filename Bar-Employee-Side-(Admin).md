@@ -2,13 +2,14 @@
 ### List of views
 
 Admin Login:
+
 ![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminLogin.png)
 
 Admin Login Responsive:
-https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminLogin2.png
+![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminLogin2.png)
 
 Admin Register
-https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRegister.png
+![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRegister.png)
 
 Admin Register Responsive:
-https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRegister2.png
+![](https://github.com/osolga/internet-technology-project/blob/main/images/adminViews/adminRegister2.png)
