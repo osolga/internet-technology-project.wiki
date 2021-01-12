@@ -70,13 +70,12 @@ Bar Employee side (admin):
 * All Reservations
 
 
-
-| User Story <br/> Number | Bear Belly Bar View                     |
-| -------------     | -------------           
-| 1                 | Responsive Website: all pages           |
-| 2                 | Consistent UI: all pages           |
-| 3                 | Admin: Dashboard, All Customers, All Reservation <br/> Customer: My Reservations|
-| 4                 | Admin: All Customers Possibility to edit customers list and reservations list <br/> Customer: Edit Profile |
+| User Story <br/> Number | Bear Belly Bar View|
+| -------------     | ------------- |       
+| 1                 | Responsive Website: all views|
+| 2                 | Consistent UI: all views|
+| 3                 | Customer: My Reservations <br/> Admin: Dashboard, All Customers, All Reservation |
+| 4                 |  Customer: Edit Profile <br/> Admin: All Customers (edit customers function), All Reservations (edit reservations function)<br/>|
 | 5                 | Admin:  Delete Reservation, Delete Customer|
 | 6                 | ---  |
 | 7                 | Sign Up form to create the personal customer profile    |
