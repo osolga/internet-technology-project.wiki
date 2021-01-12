@@ -21,4 +21,27 @@ Bar Employee side (admin):
 
 ### Design decision
 
+### User Stories vs Views
+1. As a [user], I want to have a Web app so that I can use it on my different mobile devices and desktop.
+2. As a [user], I want to see a consistent visual appearance so that I can navigate easily, and it looks professional.
+3. As a [user], I want to use list views so that I can explore and read my business data.
+4. As a [user], I want to use edit and create views so that I can maintain my business data.
+5. As a [user], I want to use the archive, delete and permanent-delete functionalities so that I can maintain my business data.
+6. As a [user], I want to share my business data so that I can give others
+read-only or editable access to my business data.
+7. As a [user], I want to create an account so that I can get access to the Web app.
+8. As a [user], I want to log-in so that I can authenticate myself.
+9. As a [user], I want to edit my profile so that my data is stored securely.
 
+
+| User Story Number | Bear Belly Bar View     |
+| -------------     | -------------           
+| 1                 | Front page              |
+| 2                 | Front page, Customer Profile Page  |
+| 3                 | Admin: Dashboard, All Customers, All Reservation pages; Customer:  |
+| 4                 | Content Cell  |
+| 5                 | Content Cell  |
+| 6                 | ---  |
+| 7                 | Sign Up form to create the personal customer profile  |
+| 8                 | Log In form to log into the personal customer profile   |
+| 9                 | Content Cell  |
