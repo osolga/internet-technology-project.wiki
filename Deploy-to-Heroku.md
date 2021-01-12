@@ -1,2 +1,10 @@
-# 1. create the app name "bear-belly-bar" and connected to github repository
+### 1. create the app name "bear-belly-bar" 
+and connected to github repository
 ![](https://github.com/osolga/internet-technology-project/blob/main/images/deployHeroku01.jpg)
+
+### 2. Add team members to be the collaborator on Heroku
+Every member can test to deploy the app.
+![](https://github.com/osolga/internet-technology-project/blob/main/images/CollaboratorTeam.jpg)
+
+### 3. Add Java at Buildpacks section before start deploy the app
+![](https://github.com/osolga/internet-technology-project/blob/main/images/JavaBuildpacks.jpg)
