@@ -20,6 +20,9 @@ Bar Employee side (admin):
 * Possibility to see the list of customers & reservations
 
 ### Design decision
+* To follow the requirements and user stories listed below we decided to go with the Bootstrap. As it is responsive, modern, fast and beautiful.
+
+* The colours used came from the main photo at the bar landing page.
 
 ### User Stories vs Views
 
