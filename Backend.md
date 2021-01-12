@@ -12,31 +12,31 @@
 
 The cumstomer Entity has the expected attributes of Id, name, email and password. Additionally, we have a username, mobile and address which could be used in future expansions in case of a forum as well as mailing the customer brochures.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Customer_attributes.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/Customer_attributes.png)
 
 The next two attributes are both one-to-many connections one of which is the reservation a customer has and the other the bills for a customer. The reservation entity which we will see later is fully implemented while the bill entity has no input connections.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Customer_mapping.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/Customer_mapping.png)
 
 * Reservation
 
 Each reservation has four attributes besides the id. The number of people expected, the day the reservation is for, which customer made the reservation as well as which table is reserved. Both other entities appearing in Reservation are mapped many-to-one from this side since a reservation can only have 1 table and 1 customer.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Reservation.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/Reservation.png)
 
 For a reservation to be made we restricted for the beginning that only one reservation can be made per day for a customer and to later check that we had to implement the following Query:
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/ReservationQuery.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/ReservationQuery.png)
 
 * BarTable
 
 BarTable is a simple Entity with the attributes id, the amount of seats there are and the list of reservations its used in.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/BarTable.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/BarTable.png)
 
 To make a successful reservation we have to make sure that there is a free table to get a list of them this Query was used:
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/BarTableQuery.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/BarTableQuery.png)
 
 ### Unused Entities
 
@@ -46,25 +46,25 @@ The following Entities exist in our database but are not in use since we hadn't 
 
 Would allow employees of the bar to look up information or make changes to it.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Admin.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/Admin.png)
 
 * Bills
 
 Would allow a customer to see his weekly tab he had with the bar and pay it. Every daily order he had is a sub entity.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Bills.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/Bills.png)
 
 * BarOrders
 
 The accumulated orders of a customer in one evening. Also showing the items ordered.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/BarOrder.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/BarOrder.png)
 
 * Menu Items
 
 Items on the menu that can be in an order.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/menuItem.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Entities/menuItem.png)
 
 ## Controller<a name="Controller"></a>
 
@@ -72,19 +72,19 @@ Items on the menu that can be in an order.
 
 The index controller allows the navigation on the sites that also allow to be seen while not logged in. The index page just redirects to the profile or the base view depending if the user is logged in. Menu is just the additional view for the menu.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Index.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Controller/Index.png)
 
 * Reservation Controller
 
 Simple Controller to show either a reservation overview or to make a new reservation.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/ReservationController.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Controller/ReservationController.png)
 
 * Customer Controller
 
 The mapping for the customer/user. Mostly standard only special is that our login/register page are the same html and that the page that shows the profile uses the get profile to show information.
 
-![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/CustomerController.png)
+![](https://github.com/osolga/internet-technology-project/blob/main/images/Backend/Controller/CustomerController.png)
 
 ## Endpoints<a name="Endpoints"></a>
 
