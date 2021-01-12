@@ -14,3 +14,5 @@ Every member can test to deploy the app.
 ![](https://github.com/osolga/internet-technology-project/blob/main/images/JavaBuildpacks.jpg)
 
 ***
+### 4. Deploy "**main**" branch
+but we got an error with push failed as the figure below
