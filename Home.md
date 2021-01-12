@@ -41,14 +41,44 @@ Web app.
 8. As a [user], I want to log-in so that I can authenticate myself.
 9. As a [user], I want to edit my profile so that my data is stored securely.
 
-| User Story Number | Bear Belly Bar View     |
+There is the list of views implemented at the Bear Belly Bar website. Each view is connected to the user story.
+
+List of views
+
+General:
+* Front Page:
+    * Landing
+    * Events
+    * Menu
+    * About Us
+    * Contact Us
+
+Bar Customer side:
+* Sign Up form <br/>
+* Log In form <br/>
+* My Profile
+* Edit Profile
+* Make Reservation
+* My Reservations list
+
+Bar Employee side (admin):
+* Sign Up form
+* Log In form
+* Edit Profile
+* Dashboard
+* All Customers 
+* All Reservations
+
+
+
+| User Story <br/> Number | Bear Belly Bar View                     |
 | -------------     | -------------           
 | 1                 | Responsive Website: all pages           |
-| 2                 | Responsive Website: all pages  |
-| 3                 | Admin: Dashboard, All Customers, All Reservation pages <br/> Customer: My Reservations|
-| 4                 | Admin: Possibility to edit customers list and reservations list <br/> Customer: Edit Profile |
+| 2                 | Consistent UI: all pages           |
+| 3                 | Admin: Dashboard, All Customers, All Reservation <br/> Customer: My Reservations|
+| 4                 | Admin: All Customers Possibility to edit customers list and reservations list <br/> Customer: Edit Profile |
 | 5                 | Admin:  Delete Reservation, Delete Customer|
 | 6                 | ---  |
-| 7                 | Sign Up form to create the personal customer profile  |
+| 7                 | Sign Up form to create the personal customer profile    |
 | 8                 | Log In form to log into the personal customer profile   |
 | 9                 | --- |
