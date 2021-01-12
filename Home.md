@@ -45,9 +45,9 @@ Web app.
 | -------------     | -------------           
 | 1                 | Front page              |
 | 2                 | Front page, Customer Profile Page  |
-| 3                 | Admin: Dashboard, All Customers, All Reservation pages <br /> Customer: My Reservations|
-| 4                 | Admin: Possibility to edit customers list and reservations list <br /> Customer: Edit Profile |
-| 5                 | Customer: ;<br /> Admin  |
+| 3                 | Admin: Dashboard, All Customers, All Reservation pages <br/> Customer: My Reservations|
+| 4                 | Admin: Possibility to edit customers list and reservations list <br/> Customer: Edit Profile |
+| 5                 | Admin  Delete Reservation, Delete Customer|
 | 6                 | ---  |
 | 7                 | Sign Up form to create the personal customer profile  |
 | 8                 | Log In form to log into the personal customer profile   |
