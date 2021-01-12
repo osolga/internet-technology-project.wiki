@@ -44,7 +44,7 @@ Web app.
 8. As a [user], I want to log-in so that I can authenticate myself.
 9. As a [user], I want to edit my profile so that my data is stored securely.
 
-**List of views implemented in Bear Belly Bar**
+**List of views implemented in the Bear Belly Bar website:**
 
 General:
 * Front Page:
@@ -70,7 +70,7 @@ Bar Employee side (admin):
 * All Customers 
 * All Reservations
 
-**This table shows that each view is connected to the user story.**
+**This table shows that each view is connected to the user story:**
 
 | User Story <br/> Number | Bear Belly Bar View|
 | -------------     | ------------- |       
