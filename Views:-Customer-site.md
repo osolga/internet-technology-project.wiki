@@ -20,3 +20,5 @@ We expected that this page shows the personal reservation that the Customer(memb
 
 ***
 
+## 4. Create a new reservation
+![](https://github.com/osolga/internet-technology-project/blob/main/images/customerViews/CusCreateReservation01.jpg)
